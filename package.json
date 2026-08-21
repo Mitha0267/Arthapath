@@ -1,0 +1,24 @@
+{
+  "name": "arthawise-wealthtech",
+  "version": "1.0.0",
+  "description": "ArthaWise - Production-grade WealthTech Web Application for CodeFury 9.0",
+  "scripts": {
+    "dev:client": "npm --prefix client run dev",
+    "dev:server": "npm --prefix server run dev",
+    "build:client": "npm --prefix client run build",
+    "build:server": "npm --prefix server run build",
+    "build": "npm run build:client && npm run build:server",
+    "start:server": "npm --prefix server run start"
+  },
+  "keywords": [
+    "wealthtech",
+    "personal-finance",
+    "codefury",
+    "hackathon",
+    "react",
+    "typescript",
+    "financial-literacy"
+  ],
+  "author": "CodeFury 9.0 Hackathon Team",
+  "license": "MIT"
+}

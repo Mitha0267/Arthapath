@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.local
+dist/
+.vite/
+
+.agents/
+.mcp.json
+mcp_config.json

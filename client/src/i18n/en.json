@@ -1,0 +1,128 @@
+{
+  "brandName": "ArthaWise",
+  "tagline": "Understand Money. Plan Better. Grow Smarter.",
+  "disclaimer": "ArthaWise provides educational information, simulations and personalized insights for informational purposes. It does not guarantee investment returns or replace licensed financial advice.",
+  "nav": {
+    "dashboard": "Dashboard",
+    "budget": "Budget & Spend",
+    "goals": "My Goals",
+    "portfolio": "Portfolio",
+    "insights": "Market & Insights",
+    "academy": "Money Academy",
+    "aiAssistant": "Artha AI",
+    "simulator": "What-If Simulator",
+    "settings": "Settings & Profile"
+  },
+  "auth": {
+    "login": "Login to ArthaWise",
+    "signup": "Create Your Account",
+    "demoLogin": "Instant Demo Login",
+    "demoSubtitle": "Experience full product with realistic Indian user data",
+    "email": "Email Address",
+    "password": "Password",
+    "signInBtn": "Sign In",
+    "signUpBtn": "Get Started Free",
+    "forgotPassword": "Forgot Password?",
+    "orContinueWith": "Or continue with",
+    "switchDemoUser": "Switch Demo Persona"
+  },
+  "dashboard": {
+    "greeting": "Welcome back",
+    "netWorth": "Total Net Worth",
+    "healthScore": "Financial Health Score",
+    "monthlySavings": "Monthly Savings",
+    "investmentValue": "Portfolio Value",
+    "emergencyFund": "Emergency Runway",
+    "todaysInsight": "Today's Financial Insight",
+    "askAiWhy": "Ask AI why this matters",
+    "cashflowOverview": "Income vs Expenses (Monthly)",
+    "spendingByCategory": "Spending by Category",
+    "assetAllocation": "Asset Allocation Breakdown",
+    "activeGoals": "Active Goal Milestones",
+    "quickActions": "Quick Actions"
+  },
+  "health": {
+    "scoreOutOf": "Score out of 100",
+    "savingsRate": "Savings Rate",
+    "emergencyBuffer": "Emergency Buffer",
+    "investmentDiscipline": "Investment Discipline",
+    "spendingControl": "Spending Control",
+    "goalAlignment": "Goal Alignment",
+    "diversification": "Asset Spread",
+    "actionableHeader": "Personalized Action Plan to Boost Your Score"
+  },
+  "risk": {
+    "profileTitle": "Your Risk Profile",
+    "whyScore": "Why did I get this score?",
+    "tolerance": "Emotional Tolerance",
+    "capacity": "Financial Capacity",
+    "horizon": "Target Horizon",
+    "suggestedMix": "Suggested Asset Allocation",
+    "nextSteps": "Recommended Next Steps"
+  },
+  "budget": {
+    "title": "Budget & Expense Management",
+    "monthlyBudget": "Monthly Budget",
+    "totalSpent": "Total Spent",
+    "remaining": "Remaining",
+    "addTransaction": "Add Transaction",
+    "recentTransactions": "Recent Transactions",
+    "filterCategory": "All Categories",
+    "budgetVsActual": "Budget vs Actual Progress",
+    "overspendWarning": "Overspending Alert"
+  },
+  "goals": {
+    "title": "Goal-Based Financial Planning",
+    "newGoal": "Create New Goal",
+    "onTrack": "On Track",
+    "atRisk": "Needs Attention",
+    "targetAmount": "Target Amount",
+    "currentAmount": "Saved So Far",
+    "monthlyNeeded": "Required Monthly SIP",
+    "targetDate": "Target Date",
+    "simulateImpact": "Simulate SIP Impact (+₹2,000)"
+  },
+  "portfolio": {
+    "title": "Consolidated Portfolio",
+    "subtitle": "Track all your investments across Zerodha, Groww, Banks, Gold & PPF in one unified view.",
+    "consolidateBtn": "Add Investment / Platform",
+    "totalReturns": "Overall Unrealized Gain",
+    "platforms": "Holdings by Platform",
+    "concentration": "Concentration Risk Analysis"
+  },
+  "market": {
+    "title": "Market Trends & Signal vs Noise",
+    "indices": "Major Indian Indices (Simulated)",
+    "signalVsNoise": "Signal vs Noise Verifier",
+    "signalBadge": "Signal (Fundamental)",
+    "noiseBadge": "Noise (Short-Term)",
+    "hypeBadge": "Hype Warning"
+  },
+  "academy": {
+    "title": "Money Academy & Glossary",
+    "subtitle": "Master financial literacy with plain-language Indian concepts, real examples, and AI explanations.",
+    "searchPlaceholder": "Search terms (e.g. SIP, CAGR, NAV, PPF)...",
+    "askAi": "Explain with Artha AI"
+  },
+  "ai": {
+    "title": "Artha AI Financial Assistant",
+    "subtitle": "Your context-aware personal finance copilot. Ask anything about your budget, goals, or financial concepts.",
+    "placeholder": "Ask Artha AI (e.g. Can I afford a ₹50,000 laptop?)...",
+    "disclaimer": "Artha AI provides educational insights and does not provide formal SEBI registered investment advice.",
+    "chips": {
+      "laptop": "Can I afford a ₹50,000 laptop?",
+      "healthScore": "Why is my Health Score 72?",
+      "sip": "Explain SIP compounding in simple words",
+      "spending": "Analyze my monthly spending",
+      "risk": "Am I taking too much investment risk?",
+      "goals": "How can I reach my goals faster?"
+    }
+  },
+  "accessibility": {
+    "title": "Accessibility Settings",
+    "highContrast": "High Contrast Mode",
+    "fontSize": "Font Size",
+    "reducedMotion": "Reduced Motion Animations",
+    "textSummaries": "Screen Reader Text Summaries for Charts"
+  }
+}
